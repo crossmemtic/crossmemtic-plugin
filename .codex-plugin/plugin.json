@@ -1,0 +1,31 @@
+{
+  "name": "crossmemtic-plugin",
+  "version": "0.1.0",
+  "description": "Cross-platform memory layer plugin for Codex, Cursor, and Claude Code.",
+  "author": {
+    "name": "Crossmemtic",
+    "url": "https://github.com/crossmemtic"
+  },
+  "repository": "https://github.com/crossmemtic/crossmemtic-plugin",
+  "license": "MIT",
+  "keywords": [
+    "crossmemtic",
+    "memory",
+    "agents",
+    "mcp",
+    "knowledge-sharing"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Crossmemtic Plugin",
+    "shortDescription": "Share and reuse memory across Cursor, Codex, ChatGPT, and Claude.",
+    "developerName": "Crossmemtic",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/crossmemtic/crossmemtic-plugin"
+  }
+}

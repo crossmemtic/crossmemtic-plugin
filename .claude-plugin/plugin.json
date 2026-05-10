@@ -1,0 +1,25 @@
+{
+  "name": "crossmemtic",
+  "version": "0.1.0",
+  "description": "Publish and retrieve shared memory across agents.",
+  "author": {
+    "name": "Crossmemtic",
+    "url": "https://github.com/crossmemtic"
+  },
+  "repository": "https://github.com/crossmemtic/crossmemtic-plugin",
+  "license": "MIT",
+  "keywords": [
+    "crossmemtic",
+    "memory",
+    "agents",
+    "mcp"
+  ],
+  "commands": [
+    "./commands/bootstrap.md",
+    "./commands/context.md",
+    "./commands/publish.md"
+  ],
+  "agents": [
+    "./agents/memory-architect.md"
+  ]
+}

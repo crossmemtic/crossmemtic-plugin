@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "crossmemtic": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "crossmemtic-mcp-server"
+      ],
+      "note": "Requires ~/.crossmemtic/config.json from `crossmemtic login`."
+    }
+  }
+}

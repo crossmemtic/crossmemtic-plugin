@@ -1,0 +1,17 @@
+{
+  "name": "crossmemtic-plugin",
+  "version": "0.1.0",
+  "description": "Cross-platform memory layer plugin for agent workflows.",
+  "author": {
+    "name": "Crossmemtic",
+    "url": "https://github.com/crossmemtic"
+  },
+  "repository": "https://github.com/crossmemtic/crossmemtic-plugin",
+  "license": "MIT",
+  "keywords": [
+    "crossmemtic",
+    "memory",
+    "agents",
+    "knowledge-sharing"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "crossmemtic-plugin",
+  "version": "0.1.0",
+  "description": "Agent plugin for Crossmemtic — skills, commands, and MCP for shared AI memory",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crossmemtic/crossmemtic-plugin.git"
+  },
+  "homepage": "https://github.com/crossmemtic/crossmemtic-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/crossmemtic/crossmemtic-plugin/issues"
+  },
+  "keywords": [
+    "crossmemtic",
+    "cursor",
+    "claude-code",
+    "codex",
+    "mcp",
+    "agents",
+    "skills",
+    "memory"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    ".codex-plugin",
+    ".claude-plugin",
+    ".plugin",
+    ".mcp.json",
+    "skills",
+    "commands",
+    "agents",
+    "README.md"
+  ],
+  "bin": {
+    "crossmemtic-plugin": "./bin/install.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
